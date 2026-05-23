@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-section {
+  background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+
+  background-size: cover;
+  background-position: center;
+
+  height: 90vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card {
+  border-radius: 15px;
+}
